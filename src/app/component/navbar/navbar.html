@@ -1,0 +1,95 @@
+<nav class="navbar navbar-expand-lg luxury-navbar fixed-top">
+  <div class="container-fluid px-4">
+    
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE-gHWCDsaUrF-i0PZ63GsF096i5zWfgT0nw&s"
+           alt="Logo" height="32">
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#navbarScroll">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarScroll">
+      <ul class="navbar-nav mx-auto gap-3">
+        <li class="nav-item">
+          <a class="nav-link active luxury-link" routerLink="/">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link luxury-link" routerLink="movies">Movies</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link luxury-link" routerLink="about">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link luxury-link" routerLink="contact">Contact</a>
+        </li>
+      </ul>
+
+      <form class="d-flex align-items-center luxury-search">
+        <input class="form-control me-2" type="search" placeholder="Search movies">
+        <button class="btn luxury-btn" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<style>
+  /* Luxury Navbar */
+.luxury-navbar {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  border-bottom: 1px solid #eee;
+}
+
+/* Links */
+.luxury-link {
+  font-weight: 500;
+  color: #333 !important;
+  position: relative;
+  padding-bottom: 4px;
+  transition: color 0.3s ease;
+}
+
+.luxury-link::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  left: 0;
+  bottom: 0;
+  background-color: #000;
+  transition: width 0.3s ease;
+}
+
+.luxury-link:hover::after {
+  width: 100%;
+}
+
+.luxury-link:hover {
+  color: #000 !important;
+}
+
+/* Search */
+.luxury-search input {
+  border-radius: 30px;
+  padding: 6px 15px;
+  border: 1px solid #ddd;
+}
+
+.luxury-btn {
+  border-radius: 30px;
+  padding: 6px 18px;
+  background-color: #000;
+  color: #fff;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.luxury-btn:hover {
+  background-color: #333;
+  transform: translateY(-1px);
+}
+
+</style>

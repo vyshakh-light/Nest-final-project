@@ -1,0 +1,48 @@
+
+<section class="contact-banner">
+  <div class="overlay"></div>
+
+  <div class="content">
+    <h1>Contact</h1>
+    <p>Let’s talk movies, ideas, or collaborations.</p>
+  </div>
+</section>
+<style>
+    .contact-banner {
+  position: relative;
+  height: 40vh;
+  background: url("https://images.unsplash.com/photo-1517602302552-471fe67acf66")
+    center / cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: system-ui, sans-serif;
+}
+
+/* Soft overlay */
+.contact-banner .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.8);
+}
+
+/* Content */
+.contact-banner .content {
+  position: relative;
+  z-index: 1;
+}
+
+.contact-banner h1 {
+  font-size: 3rem;
+  color: #111;
+  letter-spacing: 2px;
+}
+
+.contact-banner p {
+  margin-top: 8px;
+  color: #555;
+  font-size: 1rem;
+}
+
+</style>

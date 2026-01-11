@@ -1,0 +1,46 @@
+<section class="image-banner">
+  <div class="overlay"></div>
+
+  <div class="banner-content">
+    <h1>Movies.</h1>
+    <p>Discover. Watch. Remember.</p>
+  </div>
+</section>
+<style>
+    .image-banner {
+  position: relative;
+  height: 60vh;
+  background: url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba")
+    center / cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: system-ui, sans-serif;
+}
+
+/* Soft overlay for readability */
+.image-banner .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.75); /* white theme */
+}
+
+/* Content */
+.image-banner .banner-content {
+  position: relative;
+  z-index: 1;
+}
+
+.image-banner h1 {
+  font-size: 4rem;
+  color: #111;
+  letter-spacing: 2px;
+}
+
+.image-banner p {
+  margin-top: 10px;
+  color: #555;
+}
+
+</style>

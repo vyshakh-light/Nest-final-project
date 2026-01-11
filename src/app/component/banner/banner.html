@@ -1,0 +1,73 @@
+<!-- Banner -->
+<section class="movie-banner">
+  <div class="banner-overlay">
+    <div class="banner-content">
+      <h1>Track films you love.</h1>
+      <p>
+        Discover, rate, and share your favorite movies<br>
+        with people who love cinema.
+      </p>
+      <button class="cta-btn" routerLink="movies">Let’s Start</button>
+    </div>
+  </div>
+</section>
+
+<style>
+.movie-banner {
+  height: 58vh;
+  background-image: url("https://wallpapers.com/images/hd/movie-poster-collage-background-p5qblffj7cvswl5g.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* White blur overlay */
+.banner-overlay {
+  width: 100%;
+  height: 100%;
+  background: rgba(237, 233, 233, 0.601);
+  backdrop-filter: blur(0px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.banner-content {
+  max-width: 500px;
+  padding: 20px;
+}
+
+.banner-content h1 {
+  font-size: 52px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 15px;
+}
+
+.banner-content p {
+  font-size: 18px;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 35px;
+}
+
+/* CTA Button */
+.cta-btn {
+  padding: 14px 45px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 30px;
+  background: #00c030; /* Letterboxd green */
+  color: white;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.cta-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+</style>
